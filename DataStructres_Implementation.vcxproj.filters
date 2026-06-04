@@ -44,5 +44,8 @@
     <ClInclude Include="ClsStackArr.h">
       <Filter>Header Files\Core</Filter>
     </ClInclude>
+    <ClInclude Include="ClsString.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
   </ItemGroup>
 </Project>

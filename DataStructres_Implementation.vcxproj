@@ -136,6 +136,7 @@
     <ClInclude Include="ClsQueueArr.h" />
     <ClInclude Include="ClsStack.h" />
     <ClInclude Include="ClsStackArr.h" />
+    <ClInclude Include="ClsString.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">

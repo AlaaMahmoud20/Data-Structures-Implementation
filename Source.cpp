@@ -7,6 +7,7 @@ using namespace std;
 #include"ClsDynamicArray.h"
 #include"ClsQueueArr.h"
 #include"ClsStackArr.h"
+#include"ClsString.h"
 
 
 int main() {
@@ -14,27 +15,50 @@ int main() {
 
 	
 
-	ClsStackArr<int> Q;
+	ClsSimple_Undo_RedoOpration<int> Q;
+	cout << "Intial value = " << Q.Value << "\n";
 
-	Q.Push(1);
-	Q.Push(2);
-	Q.Push(3);
-	Q.Push(4);
-	Q.Print();
-	Q.Pop();
+	Q.Value = 1;
+	cout << "First Value = " << Q.Value << "\n";
+	Q.Value = 2;
+	cout << "Second Value = " << Q.Value << "\n";
+	//Q.Value = 3;
+	//cout << "thired Value = " <<Q.Value<<"\n";
 
-	cout << "\n";
 
-	Q.Print();
+	Q.Undo();
 
-	cout << "\nQueue Size:\n";
-	cout<<Q.Size();
-	cout << "\nfront:";
+	cout << " value after undo1 becoum = " << Q.Value << "\n";
+	Q.Undo();
+	cout << " value after undo2 becoum = " << Q.Value << "\n";
 
-	cout<<Q.Top();
-	cout << "\nBack:";
+	
+	Q.Redo();
 
-	cout << Q.Back();
+	cout << " value Redo1 undo becoum = " << Q.Value << "\n";
+	Q.Redo();
+	cout << " value Redo2 undo becoum = " << Q.Value << "\n";
+
+
+	//Q.Push(1); 
+	//Q.Push(2);
+	//Q.Push(3);
+	//Q.Push(4);
+	//Q.Print();
+	//Q.Pop();
+
+	//cout << "\n";
+
+	//Q.Print();
+
+	//cout << "\nQueue Size:\n";
+	//cout<<Q.Size();
+	//cout << "\nfront:";
+
+	//cout<<Q.Top();
+	//cout << "\nBack:";
+
+	//cout << Q.Back();
 
 	/*Q.PushBack(2);
 	Q.PushBack(3);

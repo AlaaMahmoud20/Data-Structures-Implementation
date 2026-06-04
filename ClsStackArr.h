@@ -13,7 +13,7 @@ public :
 	void Push(T value) {_ArrList.InserAtBegining(value);}
 	void Pop()         {_ArrList.DeleteFirst();}
 	void Clear()       {_ArrList.Clear();}
-	
+	bool Empty()	   { return Size() == 0; }
 		
 
 
